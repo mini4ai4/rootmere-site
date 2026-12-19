@@ -97,6 +97,10 @@ from outside this arc are welcome to ask.
 - [The empty plate at Christmas Eve](https://rootmere.com/article-table/): what the extra place
   at Wigilia and the kutia left out overnight were for, why after 1863 the plate meant the deported
   and the emigrants, and how one question at the table can turn it back into a name you can search.
+- [The village that isn't on any map](https://rootmere.com/article-map/): why the home village written on a
+  passenger manifest or naturalization paper often can't be found (written by ear, Polish/German/Hungarian names for one
+  place, parish or district instead of village) and how to find it: read it in the clerk's language, check neighbors on
+  the manifest and the 1907+ nearest-relative column, use gazetteers (JewishGen, Gesher Galicia, Slownik geograficzny).
 - [The small words in the margin](https://rootmere.com/article-margin/): what the side columns and later notes
   in Catholic baptism registers of Central and Eastern Europe can tell you (legitimus, gemelli, patrini, death and
   marriage notes added later), with an 1852 Gdów register page, and why an extract may leave the margin out.
